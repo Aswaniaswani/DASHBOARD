@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0"> 
+        <title>Admin Dashboard</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        
+            <div id="sidebar">
+                <div class="sidebar-title">
+                    <h3>ProGrad</h3>
+                </div><br>
+                    <ul class="sidebar-list">
+                        <li class="sidebar-list-item">
+                            <a href="#">
+                                <i class="fa-solid fa-house"></i>&nbsp;Dashboard
+                            </a>
+                        </li>
+                        <li class="sidebar-list-item">
+                            <a href="#progress">
+                                <i class="fa-solid fa-chart-line"></i>&nbsp;Progress
+                            </a>
+                        </li>
+                        <li class="sidebar-list-item">
+                            <a href="#course">
+                                <i class="fa-solid fa-book"></i>&nbsp;My Courses
+                            </a>
+                        </li>
+                        <li class="sidebar-list-item">
+                            <a href="#task">
+                                <i class="fa-solid fa-list-check"></i>&nbsp;Tasks
+                            </a>
+                        </li>
+                        <li class="sidebar-list-item">
+                            <a href="#certificates">
+                                <i class="fa-solid fa-graduation-cap"></i>&nbsp;Certificates
+                            </a>
+                        </li>
+                        <!-- <li class="sidebar-list-item">
+                            <a href="#">
+                                <i class="fa-solid fa-gear"></i>&nbsp;Settings
+                            </a>
+                        </li> -->
+                        <!-- <li class="sidebar-list-item">
+                            <a href="" >
+                                <i class="fa-solid fa-circle-user"></i></i>&nbsp;Logout
+                            </a>
+                        </li> -->
+                        <button class="buttons" onclick="msg()"><i class="fa-solid fa-circle-user"></i>&nbsp;Logout</button>
+                    </ul>
+                </div>
+            
+
+            <div class="main-container">
+                <div class="header">
+                    <div class="header-left">
+                        <i class="fa-solid fa-bars menu-btn" onclick="toggleMenu()"></i>
+                        <h4>Welcome Back, Student!</h4>
+                    </div>
+                    <a href="#"><i class="fa-regular fa-circle-user fa-xl"></i></a>
+                </div><br>
+
+                <section id="progress">
+                    <div class="row mb-4">
+                        <div class="col-md-4">
+                            <div class="box">
+                                <h4>Overall Progress</h4><br>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 60%;">60%</div>
+                                </div><br>
+                                <h6>Great Work! Keep pushing forward <i class="fa-duotone fa-solid fa-party-horn"></i></h6>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="box">
+                                <h4>Tasks Completed</h4>
+                                <h2 class="fw-bold text-success">35/60</h2>
+                                <h6>you're improving well done!</h6>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="box">
+                                <h4>Certificates Earned</h4>
+                                <h2 class="fw-bold text-danger">03</h2>
+                                <h6>You're building a strong portfolio</h6>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="course">
+                    <h4 class="fw-bold mt-4">My Courses</h4>
+                    <div class="row g-4 mt-2">
+                        <div class="col-md-4">
+                            <div class="card course-card zoom">
+                                <img src="image/full-stack.jpg" class="card-img-top">
+                                <div class="card-body">
+                                    <h5 class="fw-bold">Full-Stack Web Development</h5>
+                                    <p class="text-muted small">HTML ,CSS ,JS ,React ,Node.js</p>
+                                    <a href="full.html"><button class="btn btn-primary w-100">Continue Learning</button></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card course-card zoom">
+                                <img src="image/dj.jpg" class="card-img-top">
+                                <div class="card-body">
+                                    <h5 class="fw-bold">Python + Django Master Class</h5>
+                                    <p class="text-muted small">Django ,API's ,Deployment</p>
+                                    <a href="python.html"><button class="btn btn-primary w-100">Continue Learning</button></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card course-card zoom">
+                                <img src="image/python.jpg" class="card-img-top" alt="Card Image">
+                                <div class="card-body">
+                                    <h5 class="fw-bold">Data science with Python</h5>
+                                    <p class="text-muted small">Numpy ,Pandas ,ML</p>
+                                    <a href="data.html"><button class="btn btn-primary w-100">Continue Learning</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="task">
+                    <h4 class="fw-bold mt-5">Pending Tasks</h4>
+                    <ul class="list-group mt-3">
+                        <li class="list-group-item d-flex justify-content-between">
+                            Build a TODO app using Javascript
+                            <span class="badge bg-warning">Pending</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            Django Login/Logout Systm
+                            <span class="badge bg-success">Completed</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            Create API using Flask
+                            <span class="badge bg-warning">Pending</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="certificates">
+                    <h4 class="fw-bold mt-5">Certificates</h4>
+                    <div class="row mt-3">
+                        <div class="col-md-4">
+                            <div class="box text-center">
+                                <h5>Advanced Python</h5>
+                                <button class="btn btn-outline-primary mt-2">Download</button>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="box text-center">
+                                <h5>Front-end Developer</h5>
+                                <button class="btn btn-outline-primary mt-2">Download</button>
+                            </div>
+                        </div>
+                        <div class="col-md-4 ">
+                            <div class="box text-center">
+                                <h5>Django Proffesional</h5>
+                                <button class="btn btn-outline-primary mt-2">Download</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <script>
+            function toggleMenu() {
+            document.getElementById("sidebar").classList.toggle("active");
+        }
+            function msg(){
+                alert("Log out successfully!!!");
+            }
+        </script>
+    </body>
+</html>
